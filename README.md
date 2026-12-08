@@ -1,16 +1,96 @@
-# React + Vite
+# AI-Enabled Real-Time Collaboration & Community Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern community platform designed to bring people together through collaborative discussions, knowledge sharing, and interactive communication.
 
-Currently, two official plugins are available:
+## 🚀 Project Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The AI-Enabled Real-Time Collaboration & Community Platform aims to provide users with a simple and engaging space to share ideas, discuss topics, and interact with a community.
 
-## React Compiler
+The current version is a frontend MVP built using React and Vite.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+- Interactive community dashboard
+- Create and publish discussion posts
+- View community discussions
+- Upvote posts
+- Comment on discussions
+- Search discussions
+- Filter posts by category
+- Trending discussions
+- Chat interface
+- Local storage for saving posts
+- Responsive user interface
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+- React.js
+- JavaScript
+- Vite
+- CSS3
+- Lucide React
+- Browser Local Storage
+
+## 📂 Project Structure
+
+```text
+community-forum/
+├── public/
+├── src/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── README.md
+```
+
+## ⚙️ Installation & Setup
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/Pranali-mcerc/AI-Enabled-Real-Time-Collaboration-Community-Platform.git
+```
+
+2. Navigate to the project directory:
+
+```bash
+cd AI-Enabled-Real-Time-Collaboration-Community-Platform
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+5. Open the local URL displayed in your terminal.
+
+## 🔮 Future Scope
+
+- AI-powered discussion recommendations
+- AI-based content summarization
+- Real-time multi-user messaging using WebSockets
+- User authentication and authorization
+- Backend API integration
+- Database integration
+- Community moderation tools
+- Advanced search functionality
+
+## 👩‍💻 Author
+
+**Pranali Golesar**
+
+GitHub: https://github.com/Pranali-mcerc
+
+## 📌 Project Status
+
+Frontend MVP – In Progress
